@@ -1,0 +1,53 @@
+# Dependências
+/node_modules
+/.pnp
+.pnp.js
+
+# Build
+/build
+/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Testes
+/coverage
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos do React
+.eslintcache
+
+# Vite
+vite.config.ts.timestamp*
+
+# Next.js (caso use)
+/.next/
+/out/
+
+# Misc
+*.log
